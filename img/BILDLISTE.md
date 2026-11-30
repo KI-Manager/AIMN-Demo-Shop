@@ -23,7 +23,7 @@ Lizenz: [Pexels-Lizenz](https://www.pexels.com/license/) (Stand 30.11.2026): kos
 - **Erzeugt:** am 30.11.2026 mit KI (Claude, Anthropic) als SVG-Code, auf Anweisung des Betreibers. Es wurde kein fremdes Bild als Vorlage verwendet. Es sind erkennbar gezeichnete Illustrationen ohne Personen, Marken oder Logos.
 - **Kennzeichnung:** Auf jeder Karte und Produktseite steht „KI-generiert“ direkt am Bild.
 - **Urheberrecht:** Ein Werk setzt eine menschlich-schöpferische Gestaltung voraus (Handout Abschnitt 2.8). Ob und wie weit die Gestaltung hier schutzfähig ist, wurde nicht geprüft. Ein Exklusivrecht ist nicht zugesichert.
-- **Anbieter, Tarif und Bedingungen:** Welcher Tarif beim Erzeugen galt und welche Nutzungsbedingungen des Anbieters damals galten, ist **noch nicht festgehalten** und muss der Betreiber ergänzen. Es ist keine Lizenzangabe erfunden.
+- **Anbieter, Tarif und Bedingungen:** Anbieter ist Anthropic (Claude). Die [Consumer-Nutzungsbedingungen](https://www.anthropic.com/legal/consumer-terms) wurden am 30.11.2026 gelesen: Der Anbieter überträgt dem Nutzer seine Rechte an den Ausgaben, soweit er welche hat, vorbehaltlich der Einhaltung der Bedingungen (Abschnitt „Rights and Responsibilities“). **Nicht nachweisbar:** Welcher Tarif beim Erzeugen galt, und ob die Consumer-Bedingungen oder die Commercial-Bedingungen (Team/Enterprise, Firmenkonto) gelten, ist nicht belegt. Das muss der Betreiber ergänzen. Es ist keine Lizenzangabe erfunden.
 - **Änderungen:** keine, die Dateien sind unverändert wie erzeugt.
 
 | Datei | Seite | Alternativtext |
@@ -54,3 +54,23 @@ Lizenz: [Pexels-Lizenz](https://www.pexels.com/license/) (Stand 30.11.2026): kos
 |---|---|---|---|
 | `logo.png` | Kopfzeile, Fußzeile, Kassenfenster | eigenes AIMN-Logo des Betreibers | leer (Schmuckbild neben dem Wort „AIMN“) |
 | `favicon.png` | Browser-Tab aller Seiten | dasselbe Logo | – (Tab-Symbol) |
+
+## Prüfprotokoll der Pexels-Fotos (Entscheidungsweg nach Handout Abschnitt 4)
+
+Geprüft am 30.11.2026 durch Sichtprüfung der Fotos (960 × 600 px, ein Foto zusätzlich bis 2400 px vergrößert). Die [Pexels-Lizenzseite](https://www.pexels.com/license/) wurde am selben Tag gelesen und entspricht den Angaben oben: kostenlos, Bearbeitung erlaubt, keine Namensnennung nötig; verboten sind u. a. erkennbare Personen in schlechtem Licht, eine Empfehlung durch Personen oder Marken anzudeuten, unveränderter Weiterverkauf, Nutzung als Teil einer Marke. Eine **gespeicherte Kopie** der Lizenz- und Bildseiten gibt es nicht.
+
+| Foto | Personen | Marken, Logos, Kunstwerke | Ergebnis |
+|---|---|---|---|
+| `produkt-office.jpg` | keine erkennbar | Laptop mit kleinem Bildschirminhalt, bei 960 px kein Logo lesbar | nutzbar, Restzweifel gering |
+| `produkt-policy.jpg` | keine | keine erkennbar | nutzbar |
+| `produkt-risk.jpg` | keine | keine erkennbar | nutzbar |
+| `produkt-starter.jpg` | keine | keine erkennbar | nutzbar |
+| `produkt-roi.jpg` | keine | **auf dem Textmarker ist ein rundes Markenzeichen erkennbar**, Marke nicht sicher bestimmt; Taschenrechner ohne lesbares Logo | **Zweifel:** nach dem Handout bei Zweifel nicht nutzen. Empfehlung: Foto ersetzen. |
+
+## Offene Punkte und nicht nachweisbare Angaben (Stand 30.11.2026)
+
+1. **KI-Illustrationen:** Tarif und geltende Bedingungen beim Erzeugen nicht nachweisbar (siehe oben). Schutzfähigkeit ungeklärt, kein Exklusivrecht zugesichert.
+2. **Pexels-Fotos:** Gespeicherte Kopien der Bild- und Lizenzseiten fehlen. Die Originalfotos wurden nicht gesichert (die Dateien kamen bereits zugeschnitten von Pexels), ein Ordner `bilder-original` existiert nicht.
+3. **`produkt-roi.jpg`:** Markenzeichen auf dem Textmarker, Ersetzen empfohlen (Entscheidung offen).
+4. **Dateiformat:** Fotos als JPEG (das Handout nennt WebP oder JPEG), kein WebP.
+5. **Nicht geprüft:** Screenreader-Ausgabe der Alt-Texte, Firefox und Safari, echte Mobilgeräte.
