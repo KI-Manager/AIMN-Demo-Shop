@@ -446,3 +446,17 @@ footer a:focus-visible,footer .btn:focus-visible,footer input:focus-visible{outl
 .thumb.has-img::after{display:none}
 .thumb.has-img img{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(--r);border:1px solid var(--line2)}
 .thumb .symb{position:absolute;left:8px;bottom:8px;font-size:11px;line-height:1;padding:4px 7px;border-radius:6px;background:rgb(14 31 44/.78);color:#fff;pointer-events:none}
+
+/* Startseite: Bild der Auswahl der Redaktion, Seite „Bildnachweis“ */
+.feature .thumb.has-img{border-radius:0;aspect-ratio:8/5}
+.feature .thumb.has-img img{border:0;border-radius:0}
+.nachweis{max-width:960px;padding-top:28px;padding-bottom:56px}
+.nachweis h1{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.nachweis h2{font-size:22px;margin:32px 0 8px}
+.nachweis p{color:var(--ink2);max-width:46em}
+.tablewrap{overflow-x:auto;margin-top:12px}
+.nw{width:100%;border-collapse:collapse;font-size:15px}
+.nw th,.nw td{padding:10px 12px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line2)}
+.nw th{font-size:13px;color:var(--mute);font-weight:600}
+.nw img{display:block;width:132px;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:8px;border:1px solid var(--line2)}
+@media(max-width:600px){.nw th:nth-child(2),.nw td:nth-child(2){display:none}}

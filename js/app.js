@@ -157,7 +157,7 @@ const bottom=`
     <div class="fc">
       <div><a class="logo" href="#start" style="color:#fff"><img src="${BASE}img/logo.png" alt=""><b>AIMN</b></a><p style="margin-top:12px">AI Manager Network. Ein Übungsprojekt der Weiterbildung KI-Manager, kein echter Shop.</p>
         <form class="news" id="news"><label class="sr" for="nmail">E-Mail für Neuigkeiten</label><input id="nmail" type="email" placeholder="E-Mail für Neuigkeiten"><button class="btn buy" type="submit">Eintragen</button></form><p class="note" id="newsMsg" style="color:#a9bcc3;min-height:1.4em"></p></div>
-      <div><h4>Store</h4><p><a href="${H0}#katalog">Alle Werkzeuge</a></p><p><a href="${H0}#sammlungen">Sammlungen</a></p><p><a href="${H0}#pruefung">So prüfen wir</a></p><p><a href="#impressum">Impressum</a></p></div>
+      <div><h4>Store</h4><p><a href="${H0}#katalog">Alle Werkzeuge</a></p><p><a href="${H0}#sammlungen">Sammlungen</a></p><p><a href="${H0}#pruefung">So prüfen wir</a></p><p><a href="#impressum">Impressum</a></p><p><a href="${BASE}bildnachweis.html">Bildnachweis</a></p></div>
       <div><h4>Hilfe (fiktiv)</h4><p>Widerruf: 14 Tage bei Einmalkäufen</p><p>Abos monatlich kündbar</p><p>hallo@aimn-demo.example</p></div>
       <div><h4>Datenschutz</h4><p>Gespeichert werden nur Warenkorb, Merkliste und zuletzt angesehene Produkte, lokal in deinem Browser. Eingaben in der Kasse verlassen die Seite nicht.</p></div>
       <div id="impressum"><h4>Impressum</h4><p>Platzhalter, alle Angaben sind erfunden: AIMN Demo GmbH (fiktiv), Musterstraße 1, 12345 Beispielstadt. Vertreten durch Erika Mustermann (fiktiv). Kontakt: hallo@aimn-demo.example</p></div>
@@ -199,7 +199,39 @@ const S={q:"",type:"alle",areas:new Set(),models:new Set(),envs:new Set(),acc:ne
 const POP=["Protokoll","Richtlinie","Kundenservice","Rechnungen","Kostenlos"];
 HOME&&$("popular").insertAdjacentHTML("beforeend",POP.map(w=>`<button type="button" data-pop="${w}">${w}</button>`).join(""));
 HOME&&($("proof").innerHTML=[["badge",`${P.length} geprüfte Werkzeuge`],["shield","Rechte vor dem Kauf sichtbar"],["undo","14 Tage Widerruf (fiktiv)"]].map(([i,t])=>`<span>${ico(i)}${t}</span>`).join(""));
-function renderFeature(){const p=byId.meeting;$("feature").innerHTML=`<div class="fh">${appIcon(p)}<div><b>${esc(p.name)}</b><small>Auswahl der Redaktion · ${esc(p.vendor)}</small></div><a class="btn" href="${pageUrl(p.id)}">Ansehen</a></div>${preview(p)}<div class="ff"><span class="meta">${accHTML(p.access)}</span><span class="price">${priceHTML(p)}</span><button class="add ${cart[p.id]?"in":""}" data-add="${p.id}">${cart[p.id]?"Im Warenkorb":"In den Warenkorb"}</button></div>`}
+/* Produktbilder: Alt-Text und Art je Produkt. "jpg" = Stockfoto (Pexels), "svg" = KI-generierte Illustration.
+   Quellen und Lizenzen stehen in img/BILDLISTE.md und auf der Seite bildnachweis.html; die Alt-Texte
+   auf den Produktseiten müssen mit dieser Tabelle übereinstimmen. */
+const IMG={
+  meeting:["Protokoll-Fenster mit Gesprächsblasen links und einer Aufgabenliste mit Häkchen rechts","svg"],
+  inbox:["Postfach mit vier E-Mails, jede mit einer farbigen Markierung zum Sortieren","svg"],
+  review:["Codezeilen mit einer rot markierten Zeile und einem grünen Haken","svg"],
+  ci:["Build-Kette mit einem fehlgeschlagenen roten Schritt und einer Lupe","svg"],
+  support:["Chatverlauf zwischen Kundschaft und Assistent mit Bestätigungshaken","svg"],
+  refund:["Beleg neben einem Schutzschild mit Haken","svg"],
+  seo:["Balkendiagramm mit steigenden Werten und einer Lupe mit Haken","svg"],
+  ads:["Liniendiagramm mit ansteigender Kurve über Säulen","svg"],
+  leads:["Liste mit drei Kontaktkarten und einer Lupe","svg"],
+  coldmail:["Briefumschlag mit Papierflieger","svg"],
+  markt:["Radar mit Messpunkten zur Marktbeobachtung","svg"],
+  onboard:["Checkliste mit vier Schritten neben einer Profilkarte","svg"],
+  content:["Beitragskarte, Abspielknopf und Social-Media-Beitrag, durch Pfeile verbunden","svg"],
+  rechnung:["Rechnungsdokument mit Pfeil in einen Ordner mit Haken","svg"],
+  crm:["Tabelle mit Kundendaten und einem Aktualisierungspfeil mit Haken","svg"],
+  ticket:["Drei Spalten mit sortierten Support-Tickets","svg"],
+  pmanager:["Zwei Prompt-Karten mit Textzeilen und einem Funkelsymbol","svg"],
+  pmarketing:["Textkarte mit Schaltfläche neben einem Megafon","svg"],
+  pdev:["Code-Editor mit spitzen Klammern und Schrägstrich","svg"],
+  policy:["Ordner und Papiere auf einem Schreibtisch","jpg"],
+  risk:["Stapel schwarzer Ringordner","jpg"],
+  roi:["Notizheft mit Taschenrechner und Stiften auf einem Holztisch","jpg"],
+  starter:["Klemmbrett, Notizbuch und Stift auf einem Holztisch","jpg"],
+  office:["Heller Schreibtisch mit Laptop vor einem Fenster","jpg"]
+};
+const prodImg=id=>`${BASE}img/produkt-${id}.${IMG[id][1]}`;
+const imgAlt=id=>IMG[id][0]+(IMG[id][1]==="jpg"?" (Stockfoto, Symbolbild)":" (KI-generierte Illustration, Symbolbild)");
+const imgTag=(id,lazy)=>`<img src="${prodImg(id)}" alt="${esc(imgAlt(id))}" width="${IMG[id][1]==="jpg"?960:480}" height="${IMG[id][1]==="jpg"?600:300}"${lazy?' loading="lazy" decoding="async"':' fetchpriority="high"'}><span class="symb" aria-hidden="true">${IMG[id][1]==="jpg"?"Symbolbild · Foto":"Symbolbild · KI-generiert"}</span>`;
+function renderFeature(){const p=byId.meeting;$("feature").innerHTML=`<div class="fh">${appIcon(p)}<div><b>${esc(p.name)}</b><small>Auswahl der Redaktion · ${esc(p.vendor)}</small></div><a class="btn" href="${pageUrl(p.id)}">Ansehen</a></div><a class="thumb has-img fimg" href="${pageUrl(p.id)}" tabindex="-1" aria-label="Details zu ${esc(p.name)}">${imgTag(p.id,false)}</a><div class="ff"><span class="meta">${accHTML(p.access)}</span><span class="price">${priceHTML(p)}</span><button class="add ${cart[p.id]?"in":""}" data-add="${p.id}">${cart[p.id]?"Im Warenkorb":"In den Warenkorb"}</button></div>`}
 HOME&&renderFeature();
 const COLL=[
  {k:"sicher",t:"Sicher starten",d:"Werkzeuge, die nur mit Daten arbeiten, die du ausdrücklich übergibst.",f:{acc:"niedrig"}},
@@ -226,11 +258,8 @@ function filtered(){
   const f={order:(a,b)=>a.order-b.order,asc:(a,b)=>a.cents-b.cents||a.order-b.order,desc:(a,b)=>b.cents-a.cents||a.order-b.order}[S.sort];
   return r.sort(f);
 }
-/* Produktbild im Katalog: fünf Stockfotos (Quellen in img/BILDNACHWEISE.md), sonst eigene Illustration */
-const PHOTOS=new Set(["office","policy","risk","starter","roi"]);
-const prodImg=id=>`${BASE}img/produkt-${id}.${PHOTOS.has(id)?"jpg":"svg"}`;
 const cardHTML=p=>`<article class="card">
-  <a class="thumb has-img" href="${pageUrl(p.id)}" aria-label="Details zu ${esc(p.name)}" tabindex="-1"><img src="${prodImg(p.id)}" alt="" width="480" height="300" loading="lazy" decoding="async"><span class="symb" aria-hidden="true">Symbolbild</span></a>
+  <a class="thumb has-img" href="${pageUrl(p.id)}" aria-label="Details zu ${esc(p.name)}" tabindex="-1">${imgTag(p.id,true)}</a>
   <div class="ch">${appIcon(p)}<div><h3><a href="${pageUrl(p.id)}">${esc(p.name)}</a></h3><span class="by">${esc(p.vendor)}${ico("badge")}</span></div><button class="fav" data-fav="${p.id}" aria-pressed="${favs.includes(p.id)}" aria-label="${esc(p.name)} merken">${ico("heart")}</button></div>
   <p>${esc(p.desc)}</p>
   <div class="meta">${accHTML(p.access)}</div>

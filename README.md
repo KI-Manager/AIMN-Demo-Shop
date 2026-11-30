@@ -32,3 +32,8 @@ img/  fonts/      Bilder und lokale Schrift
 
 ## Lokal ausprobieren
 `index.html` über einen lokalen Webserver öffnen (z. B. `http://localhost:8000/`). Eine Installation ist nicht nötig.
+
+## Bilder und Nachweise
+- Alle Produktbilder sind **Symbolbilder, keine Produktfotos**. 5 Stockfotos stammen von Pexels, 19 Illustrationen sind **KI-generiert** und am Bild so gekennzeichnet.
+- Herkunft, Lizenz und Alternativtext jedes Bildes: `img/BILDLISTE.md` und die Seite `bildnachweis.html` (im Fuß jeder Seite verlinkt).
+- Alle Bilder liegen lokal in `img/`, es wird nichts von fremden Servern geladen.
