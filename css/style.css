@@ -440,3 +440,9 @@ footer a:focus-visible,footer .btn:focus-visible,footer input:focus-visible{outl
 .cartpage #cpBody .cta,.cartpage #cpBody .btn.ghost{margin-top:10px}
 .cartpage #cpBody a.btn{display:flex;align-items:center;justify-content:center;text-decoration:none}
 .drawer .db a.btn{display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:10px}
+
+/* Produktbild in den Katalogkarten (Foto oder Illustration, Format 8:5) */
+.thumb.has-img{aspect-ratio:8/5;background:var(--soft)}
+.thumb.has-img::after{display:none}
+.thumb.has-img img{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(--r);border:1px solid var(--line2)}
+.thumb .symb{position:absolute;left:8px;bottom:8px;font-size:11px;line-height:1;padding:4px 7px;border-radius:6px;background:rgb(14 31 44/.78);color:#fff;pointer-events:none}

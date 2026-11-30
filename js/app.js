@@ -226,8 +226,11 @@ function filtered(){
   const f={order:(a,b)=>a.order-b.order,asc:(a,b)=>a.cents-b.cents||a.order-b.order,desc:(a,b)=>b.cents-a.cents||a.order-b.order}[S.sort];
   return r.sort(f);
 }
+/* Produktbild im Katalog: fünf Stockfotos (Quellen in img/BILDNACHWEISE.md), sonst eigene Illustration */
+const PHOTOS=new Set(["office","policy","risk","starter","roi"]);
+const prodImg=id=>`${BASE}img/produkt-${id}.${PHOTOS.has(id)?"jpg":"svg"}`;
 const cardHTML=p=>`<article class="card">
-  <a class="thumb" href="${pageUrl(p.id)}" aria-label="Details zu ${esc(p.name)}" tabindex="-1">${preview(p)}</a>
+  <a class="thumb has-img" href="${pageUrl(p.id)}" aria-label="Details zu ${esc(p.name)}" tabindex="-1"><img src="${prodImg(p.id)}" alt="" width="480" height="300" loading="lazy" decoding="async"><span class="symb" aria-hidden="true">Symbolbild</span></a>
   <div class="ch">${appIcon(p)}<div><h3><a href="${pageUrl(p.id)}">${esc(p.name)}</a></h3><span class="by">${esc(p.vendor)}${ico("badge")}</span></div><button class="fav" data-fav="${p.id}" aria-pressed="${favs.includes(p.id)}" aria-label="${esc(p.name)} merken">${ico("heart")}</button></div>
   <p>${esc(p.desc)}</p>
   <div class="meta">${accHTML(p.access)}</div>
