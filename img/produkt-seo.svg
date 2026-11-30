@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" data-c="#c2571a">
 <title>Symbolbild: KI-Agent „Technischer SEO-Audit-Agent“ (Illustration, kein Produktfoto)</title>
-<rect width="240" height="150" rx="12" fill="#c2571a"/>
-<circle cx="205" cy="22" r="58" fill="#fff" fill-opacity=".08"/>
-<circle cx="30" cy="140" r="46" fill="#fff" fill-opacity=".07"/>
-<g transform="translate(84 27) scale(3)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="11" rx="3"></rect><path d="M12 7V4M9 12h0M15 12h0M9.5 15h5"></path></g>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2571a"/><stop offset="1" stop-color="#c2571a" stop-opacity=".78"/></linearGradient></defs>
+<rect width="480" height="300" rx="20" fill="url(#g)"/>
+<rect width="480" height="300" rx="20" fill="#000" fill-opacity=".18"/>
+<circle cx="430" cy="40" r="110" fill="#fff" fill-opacity=".07"/>
+<circle cx="50" cy="285" r="90" fill="#fff" fill-opacity=".06"/>
+<rect x="72" y="70" width="336" height="196" rx="18" fill="#000" fill-opacity=".16"/>
+<rect x="72" y="62" width="336" height="196" rx="18" fill="#fff"/>
+<rect x="72" y="62" width="336" height="26" rx="18" fill="#f1f5f9"/><rect x="72" y="76" width="336" height="12" fill="#f1f5f9"/>
+<circle cx="92" cy="75" r="4.5" fill="#ef4444"/><circle cx="108" cy="75" r="4.5" fill="#f59e0b"/><circle cx="124" cy="75" r="4.5" fill="#22c55e"/>
+<rect x="98" y="196" width="22" height="40" rx="5" fill="#c2571a" fill-opacity="0.35"/>
+<rect x="132" y="181" width="22" height="55" rx="5" fill="#c2571a" fill-opacity="0.48"/>
+<rect x="166" y="160" width="22" height="76" rx="5" fill="#c2571a" fill-opacity="0.61"/>
+<rect x="200" y="133" width="22" height="103" rx="5" fill="#c2571a" fill-opacity="0.74"/>
+<rect x="234" y="100" width="22" height="136" rx="5" fill="#c2571a" fill-opacity="0.87"/>
+<rect x="268" y="111" width="22" height="125" rx="5" fill="#c2571a" fill-opacity="1"/>
+<path d="M96 238h210" stroke="#cbd5e1" stroke-width="2"/><circle cx="356" cy="140" r="34" fill="#fff" stroke="#c2571a" stroke-width="8"/><path d="M381 165l24 24" stroke="#c2571a" stroke-width="10" stroke-linecap="round"/><path d="M342 142l10 10 18-22" fill="none" stroke="#16a34a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

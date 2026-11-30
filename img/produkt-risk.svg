@@ -1,7 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" data-c="#0e1f2c">
 <title>Symbolbild: Vorlage „Risiko-Register für KI-Projekte“ (Illustration, kein Produktfoto)</title>
-<rect width="240" height="150" rx="12" fill="#0e1f2c"/>
-<circle cx="205" cy="22" r="58" fill="#fff" fill-opacity=".08"/>
-<circle cx="30" cy="140" r="46" fill="#fff" fill-opacity=".07"/>
-<g transform="translate(84 27) scale(3)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4M10 12h5M10 16h5"></path></g>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1f2c"/><stop offset="1" stop-color="#0e1f2c" stop-opacity=".78"/></linearGradient></defs>
+<rect width="480" height="300" rx="20" fill="url(#g)"/>
+<rect width="480" height="300" rx="20" fill="#000" fill-opacity=".18"/>
+<circle cx="430" cy="40" r="110" fill="#fff" fill-opacity=".07"/>
+<circle cx="50" cy="285" r="90" fill="#fff" fill-opacity=".06"/>
+<rect x="72" y="70" width="336" height="196" rx="18" fill="#000" fill-opacity=".16"/>
+<rect x="72" y="62" width="336" height="196" rx="18" fill="#fff"/>
+<rect x="72" y="62" width="336" height="26" rx="18" fill="#f1f5f9"/><rect x="72" y="76" width="336" height="12" fill="#f1f5f9"/>
+<circle cx="92" cy="75" r="4.5" fill="#ef4444"/><circle cx="108" cy="75" r="4.5" fill="#f59e0b"/><circle cx="124" cy="75" r="4.5" fill="#22c55e"/>
+<rect x="104" y="104" width="54" height="38" rx="8" fill="#16a34a" fill-opacity="0.45"/>
+<rect x="164" y="104" width="54" height="38" rx="8" fill="#16a34a" fill-opacity="0.57"/>
+<rect x="224" y="104" width="54" height="38" rx="8" fill="#f59e0b" fill-opacity="0.69"/>
+<rect x="104" y="148" width="54" height="38" rx="8" fill="#16a34a" fill-opacity="0.57"/>
+<rect x="164" y="148" width="54" height="38" rx="8" fill="#f59e0b" fill-opacity="0.69"/>
+<rect x="224" y="148" width="54" height="38" rx="8" fill="#ef4444" fill-opacity="0.81"/>
+<rect x="104" y="192" width="54" height="38" rx="8" fill="#f59e0b" fill-opacity="0.69"/>
+<rect x="164" y="192" width="54" height="38" rx="8" fill="#ef4444" fill-opacity="0.81"/>
+<rect x="224" y="192" width="54" height="38" rx="8" fill="#ef4444" fill-opacity="0.93"/>
+<path d="M96 100v140h200" fill="none" stroke="#94a3b8" stroke-width="2"/><circle cx="220" cy="128" r="10" fill="#fff" stroke="#0e1f2c" stroke-width="4"/>
+<rect x="330" y="112" width="70" height="8" rx="4" fill="#cbd5e1"/>
+<circle cx="318" cy="116" r="4" fill="#0e1f2c"/>
+<rect x="330" y="140" width="50" height="8" rx="4" fill="#cbd5e1"/>
+<circle cx="318" cy="144" r="4" fill="#0e1f2c"/>
+<rect x="330" y="168" width="70" height="8" rx="4" fill="#cbd5e1"/>
+<circle cx="318" cy="172" r="4" fill="#0e1f2c"/>
+<rect x="330" y="196" width="50" height="8" rx="4" fill="#cbd5e1"/>
+<circle cx="318" cy="200" r="4" fill="#0e1f2c"/>
 </svg>
